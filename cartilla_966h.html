@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Cartilla de Mantenimiento CAT 966H</title>
+
+    <link rel="stylesheet" href="formato_cartilla_966h.css">
+</head>
+<body>
+
+    <!-- ENCABEZADO -->
+    <header class="encabezado-cetemin">
+
+        <div class="contenedor-logo">
+            <img src="recursos_cartilla/logo_cetemin.png"
+                 alt="Logo CETEMIN"
+                 class="logo-cetemin">
+        </div>
+
+        <div class="titulo-principal">
+            <h1>CARTILLA DE MANTENIMIENTO</h1>
+            <h2>CARGADOR FRONTAL CAT 966H</h2>
+        </div>
+
+        <div class="contenedor-logo">
+            <img src="recursos_cartilla/logo_personal.png"
+                 alt="Logo Personal"
+                 class="logo-personal">
+        </div>
+
+    </header>
+<section class="franja-tecnica">
+    <div>
+        <strong>EQUIPO:</strong>
+        <span>Cargador Frontal CAT 966H</span>
+    </div>
+
+    <div>
+        <strong>SERIE:</strong>
+        <span>RYF01031</span>
+    </div>
+
+    <div>
+        <strong>ÁREA:</strong>
+        <span>Mantenimiento de Maquinaria Pesada</span>
+    </div>
+
+    <div>
+        <strong>INSTITUCIÓN:</strong>
+        <span>CETEMIN</span>
+    </div>
+</section>
+    <!-- CONTENIDO PRINCIPAL -->
+    <main class="contenido-principal">
+
+        <section class="panel-inicio">
+
+    <div class="presentacion-cartilla">
+        <h2>Programa de Mantenimiento Preventivo</h2>
+        <p>
+            Seleccione el intervalo de mantenimiento correspondiente para registrar,
+            verificar e imprimir las actividades realizadas en el Cargador Frontal CAT 966H.
+        </p>
+    </div>
+
+    <section class="menu-pm">
+
+        <button class="tarjeta-menu" onclick="mostrarPM('50')">
+            <span class="icono-pm">🔧</span>
+            <strong>50 H</strong>
+            <small>Semanal</small>
+        </button>
+
+        <button class="tarjeta-menu" onclick="mostrarPM('250')">
+            <span class="icono-pm">🛠️</span>
+            <strong>250 H</strong>
+            <small>PM1</small>
+        </button>
+
+        <button class="tarjeta-menu" onclick="mostrarPM('500')">
+            <span class="icono-pm">⚙️</span>
+            <strong>500 H</strong>
+            <small>PM2</small>
+        </button>
+
+        <button class="tarjeta-menu" onclick="mostrarPM('1000')">
+            <span class="icono-pm">🧰</span>
+            <strong>1000 H</strong>
+            <small>PM3</small>
+        </button>
+
+        <button class="tarjeta-menu" onclick="mostrarPM('2000')">
+            <span class="icono-pm">🚜</span>
+            <strong>2000 H</strong>
+            <small>PM4</small>
+        </button>
+
+    </section>
+
+</section>
+
+        <!-- AQUÍ SE CARGARÁ CADA PM -->
+        <section id="contenedor-pm">
+
+        </section>
+
+    </main>
+
+    <!-- PIE DE PÁGINA -->
+    <footer class="pie-pagina">
+
+        <p>
+            Cartilla de Mantenimiento CAT 966H - CETEMIN
+        </p>
+
+    </footer>
+
+    <script src="funciones_cartilla_966h.js"></script>
+
+</body>
+</html>
